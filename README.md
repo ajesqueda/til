@@ -12,3 +12,4 @@ grouped by topic.
 - [Java's silent number traps](java/number-traps.md) — int overflow, narrowing casts and null unboxing, proven with `java -ea` and read in `javap -c`
 - [The protocol stack is a stack](java/encapsulation-as-a-stack.md) — TCP/IP encapsulation with records and a `Deque`, header overhead by payload size, and where ARP really sits
 - [IPv4 addresses are 32-bit numbers](java/ipv4-bit-math.md) — dotted ↔ long, CIDR masks and private ranges, signed bytes, `|` vs `+`, and wrapping TCP sequence numbers
+- [try-with-resources closes before `catch` runs](java/try-with-resources-closes-before-catch.md) — close order, suppressed exceptions, and why a 500 sent from the outer `catch` never reaches the client
